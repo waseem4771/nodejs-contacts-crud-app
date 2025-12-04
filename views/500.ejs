@@ -1,0 +1,19 @@
+<%- include('partials/header.ejs') %>
+
+<main class="py-5">
+  <div class="container text-center">
+    <h1 class="display-4 text-warning">500</h1>
+    <p class="lead">Internal Server Error</p>
+    <p class="text-muted">Something went wrong on the server. Please try again later.</p>
+
+    <% if (typeof error !== 'undefined') { %>
+      <div class="alert alert-danger mt-3">
+        <strong>Error:</strong> <%= error.message %>
+      </div>
+    <% } %>
+
+    <a href="/" class="btn btn-primary mt-3">Go Back Home</a>
+  </div>
+</main>
+
+<%- include('partials/footer.ejs') %>
